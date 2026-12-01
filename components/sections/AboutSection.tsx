@@ -4,11 +4,6 @@ import { Eyebrow, labelSize, titleSize } from "@/components/ui/SectionHeading";
 import { sectionSpace } from "@/components/ui/sectionSpace";
 import { Icon } from "@/components/ui/Icon";
 
-const featureTones: Record<string, string> = {
-  green: "from-[var(--color-green-halo-from)] to-[var(--color-green-halo-to)]",
-  blue: "from-[var(--color-blue-halo-from)] to-[var(--color-blue-halo-to)]",
-};
-
 /** Centred label, two-line title and text, then four round icons with their names in a line-divided row */
 export const AboutSection = ({ data }: { data?: AboutData }) => {
   if (!data) return null;
@@ -34,9 +29,7 @@ export const AboutSection = ({ data }: { data?: AboutData }) => {
               {index > 0 && <li aria-hidden="true" className="hidden h-[5rem] w-px bg-[var(--color-border)] lg:block" />}
               <li data-reveal data-reveal-delay={index * 100} className="group flex flex-col items-center lg:w-[17.8rem]">
                 <span
-                  className={`grid size-14 place-items-center rounded-full bg-gradient-to-br text-[var(--color-green)] transition-colors group-hover:from-[var(--color-green)] group-hover:to-[var(--color-green)] group-hover:text-[var(--color-white)] sm:size-16 lg:size-[4.7rem] ${
-                    featureTones[feature.tone] ?? featureTones.green
-                  }`}
+                  className="grid size-14 place-items-center rounded-full bg-gradient-to-br text-[var(--color-green)] transition-colors group-hover:from-[var(--color-green)] group-hover:to-[var(--color-green)] group-hover:text-[var(--color-white)] sm:size-16 lg:size-[4.7rem] from-[var(--color-green-halo-from)] to-[var(--color-green-halo-to)]"
                 >
                   <Icon name={feature.icon} className="size-6 sm:size-[1.8rem] lg:size-[2.75rem]" strokeWidth={2.4} />
                 </span>

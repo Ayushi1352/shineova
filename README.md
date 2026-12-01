@@ -26,10 +26,10 @@ components/
                         buttonStyles, sectionSpace
 data/templates.json     all content (sections and their variants)
 types/templates.types.ts
-public/images/          photos (cut from the design), logo and favicon
+public/images/          photos (cut from the design) and logo (favicon: `app/icon.png`)
 ```
 
-Each section's `id` in `templates.json` matches a menu link (`#about` → `id="about"`). The form's service list is built from the Services section's titles.
+Each section's `id` in `templates.json` matches a menu link (`#about` → `id="about"`). The form's service list is `serviceOptions` in `EnquiryForm`.
 
 ## Responsive
 

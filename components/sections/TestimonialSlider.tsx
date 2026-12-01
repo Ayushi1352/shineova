@@ -7,6 +7,8 @@ import { Icon } from "@/components/ui/Icon";
 import { fill } from "@/components/ui/text";
 
 const AUTOPLAY_MS = 6000;
+/** the review shown first (the middle one of the design) */
+const START_INDEX = 1;
 
 /** White round arrow button with a green ring; fills green on hover */
 const arrowClass =
@@ -20,7 +22,7 @@ const arrowClass =
  */
 export const TestimonialSlider = ({ data }: { data: TestimonialsData }) => {
   const { items } = data;
-  const [index, setIndex] = useState(Math.min(data.startIndex, items.length - 1));
+  const [index, setIndex] = useState(Math.min(START_INDEX, items.length - 1));
   const [paused, setPaused] = useState(false);
   const item = items[index];
   const ratingLabel = fill(data.ratingLabel, { rating: data.rating });

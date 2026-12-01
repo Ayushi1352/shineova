@@ -6,10 +6,10 @@ import { sectionSpaceBottom } from "@/components/ui/sectionSpace";
 import { CountUp } from "@/components/ui/CountUp";
 import { Icon } from "@/components/ui/Icon";
 
-const statTones: Record<string, string> = {
-  green: "from-[var(--color-green-tint-from)] to-[var(--color-green-tint-to)] text-[var(--color-green)]",
-  blue: "from-[var(--color-blue-tint-from)] to-[var(--color-blue-tint-to)] text-[var(--color-blue-icon)]",
-};
+const green = "from-[var(--color-green-tint-from)] to-[var(--color-green-tint-to)] text-[var(--color-green)]";
+const blue = "from-[var(--color-blue-tint-from)] to-[var(--color-blue-tint-to)] text-[var(--color-blue-icon)]";
+/** icon colours of the numbers, in order */
+const statTones = [green, blue, blue, green];
 
 /** Label pill, two-line title, one line of text, the photo in a rounded trapezoid frame, then the four numbers */
 export const HeroSection = ({ data }: { data?: HeroData }) => {
@@ -91,7 +91,7 @@ export const HeroSection = ({ data }: { data?: HeroData }) => {
               {index > 0 && <li aria-hidden="true" className="hidden h-[6.6rem] w-px bg-[var(--color-border)] lg:block" />}
               <li data-reveal data-reveal-delay={index * 100} className="flex flex-col items-center text-center">
                 <div className="flex items-center gap-2 sm:gap-3 lg:gap-[1rem]">
-                  <span className={`grid size-11 shrink-0 place-items-center rounded-full bg-gradient-to-br sm:size-14 lg:size-[4.9rem] ${statTones[stat.tone] ?? statTones.green}`}>
+                  <span className={`grid size-11 shrink-0 place-items-center rounded-full bg-gradient-to-br sm:size-14 lg:size-[4.9rem] ${statTones[index % statTones.length]}`}>
                     <Icon name={stat.icon} className="size-6 sm:size-7 lg:size-[2.8rem]" strokeWidth={2.4} />
                   </span>
                   <span className="font-heading text-[1.55rem] font-extrabold leading-none tracking-[-0.01em] text-[var(--color-primary)] sm:text-[2rem] lg:text-[2.85rem]">

@@ -29,7 +29,6 @@ export interface ContactItem {
 }
 
 export interface CompanyData {
-  name: string;
   logo: string;
   logoAlt: string;
   logoWidth: number;
@@ -67,7 +66,6 @@ export interface StatItem {
   value: number;
   suffix?: string;
   label: string;
-  tone: string;
 }
 
 export interface HeroData {
@@ -87,7 +85,6 @@ export interface FeatureItem {
   id: string;
   icon: string;
   title: string;
-  tone: string;
 }
 
 export interface AboutData {
@@ -175,7 +172,6 @@ export interface TestimonialsData {
   description: string;
   rating: number;
   ratingLabel: string;
-  startIndex: number;
   showLabel: string;
   previousLabel: string;
   nextLabel: string;

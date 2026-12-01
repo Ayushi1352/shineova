@@ -13,7 +13,6 @@
       "lang": "en"
     },
     "company": {
-      "name": "Shineova",
       "logo": "/images/shineova-logo.webp",
       "logoAlt": "Shineova — professional cleaning services",
       "logoWidth": 600,
@@ -157,32 +156,28 @@
                   "icon": "FaUsers",
                   "value": 5000,
                   "suffix": "+",
-                  "label": "Happy Customers",
-                  "tone": "green"
+                  "label": "Happy Customers"
                 },
                 {
                   "id": "homes-cleaned",
                   "icon": "HomeSparkle",
                   "value": 12000,
                   "suffix": "+",
-                  "label": "Homes Cleaned",
-                  "tone": "blue"
+                  "label": "Homes Cleaned"
                 },
                 {
                   "id": "customer-satisfaction",
                   "icon": "RosetteStar",
                   "value": 98,
                   "suffix": "%",
-                  "label": "Customer Satisfaction",
-                  "tone": "blue"
+                  "label": "Customer Satisfaction"
                 },
                 {
                   "id": "years-of-experience",
                   "icon": "LuCalendarCheck",
                   "value": 10,
                   "suffix": "+",
-                  "label": "Years of Experience",
-                  "tone": "green"
+                  "label": "Years of Experience"
                 }
               ]
             }
@@ -200,26 +195,22 @@
                 {
                   "id": "reliable-service",
                   "icon": "LuShieldCheck",
-                  "title": "Reliable Service",
-                  "tone": "green"
+                  "title": "Reliable Service"
                 },
                 {
                   "id": "eco-friendly-products",
                   "icon": "FaLeaf",
-                  "title": "Eco-Friendly Products",
-                  "tone": "green"
+                  "title": "Eco-Friendly Products"
                 },
                 {
                   "id": "trained-professionals",
                   "icon": "FaUsers",
-                  "title": "Trained Professionals",
-                  "tone": "green"
+                  "title": "Trained Professionals"
                 },
                 {
                   "id": "customer-focused",
                   "icon": "LuHeart",
-                  "title": "Customer-Focused",
-                  "tone": "green"
+                  "title": "Customer-Focused"
                 }
               ]
             }
@@ -474,7 +465,6 @@
               "description": "See what our valued customers say about our cleaning services.",
               "rating": 5,
               "ratingLabel": "{rating} out of 5 stars",
-              "startIndex": 1,
               "showLabel": "Show the review from {name}",
               "previousLabel": "Previous review",
               "nextLabel": "Next review",
