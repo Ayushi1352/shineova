@@ -49,7 +49,7 @@ const ServiceSelect = ({ icon, placeholder, options }: { icon: string; placehold
 };
 
 /** Contact form with a dummy submit: sending state, then a thank-you message in place of the button */
-export const EnquiryForm = ({ data, serviceOptions }: { data?: EnquiryFormData; serviceOptions: string[] }) => {
+export const EnquiryForm = ({ data }: { data?: EnquiryFormData }) => {
   const submit = useDummySubmit();
   if (!data) return null;
   const { fields } = data;
@@ -72,7 +72,7 @@ export const EnquiryForm = ({ data, serviceOptions }: { data?: EnquiryFormData; 
       <Field icon={fields.phone.icon}>
         <input name="phone" type="tel" required placeholder={fields.phone.placeholder} aria-label={fields.phone.placeholder} autoComplete="tel" className={field} />
       </Field>
-      <ServiceSelect icon={fields.service.icon} placeholder={fields.service.placeholder} options={serviceOptions} />
+      <ServiceSelect icon={fields.service.icon} placeholder={fields.service.placeholder} options={data.serviceOptions} />
       <div className="relative sm:col-span-2">
         <textarea
           name="message"

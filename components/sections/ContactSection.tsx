@@ -9,12 +9,10 @@ type Props = {
   data?: ContactData;
   form?: EnquiryFormData;
   company: CompanyData;
-  /** choices of the form's service list (built in app/page.tsx from the Services section) */
-  serviceOptions: string[];
 };
 
 /** Centred heading; contact details on the left, the cleaning-supplies photo in the middle (desktop) and the message card on the right */
-export const ContactSection = ({ data, form, company, serviceOptions }: Props) => {
+export const ContactSection = ({ data, form, company }: Props) => {
   if (!data) return null;
 
   return (
@@ -75,9 +73,9 @@ export const ContactSection = ({ data, form, company, serviceOptions }: Props) =
             data-reveal
             className="relative z-10 w-full rounded-[1.6rem] border-[0.1875rem] border-transparent px-5 pb-7 pt-7 shadow-[0_0.875rem_2.5rem_var(--color-shadow-card)] [background:linear-gradient(var(--color-white),var(--color-white))_padding-box,linear-gradient(180deg,var(--color-bg-form-edge)_0%,var(--color-bg-form-edge-mid)_30%,var(--color-green-border)_70%,var(--color-green-bright)_100%)_border-box] sm:px-8 lg:ml-auto lg:w-[39.1rem] lg:rounded-[2.3rem] lg:px-[2.1rem] lg:pb-[1.85rem] lg:pt-[1.7rem]"
           >
-            <h3 className="font-heading text-2xl font-extrabold leading-tight text-[var(--color-primary-dark)] lg:text-[1.9rem]">{data.formTitle}</h3>
+            <h3 className="font-heading text-2xl font-extrabold leading-tight text-[var(--color-primary-dark)] lg:text-[1.9rem]">{data.form.title}</h3>
             <span aria-hidden="true" className="mt-2 block h-1 w-16 rounded-full bg-[var(--color-green)] lg:mt-[0.55rem] lg:w-[4.3rem]" />
-            <EnquiryForm data={form} serviceOptions={serviceOptions} />
+            <EnquiryForm data={form} />
           </div>
         </div>
       </div>

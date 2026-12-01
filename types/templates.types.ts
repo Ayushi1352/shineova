@@ -45,7 +45,7 @@ export interface SocialLink {
 }
 
 export interface FooterData {
-  socialTitle: string;
+  socialLabel: string;
   socialLinks: SocialLink[];
   copyrightText: string;
 }
@@ -55,7 +55,6 @@ export interface HeaderData {
   homeLabel: string;
   navLinks: LinkItem[];
   callLabel: string;
-  /** id of the company contact item the "Call Us" button dials */
   callItemId: string;
   mobileNavLabel: string;
   openMenuLabel: string;
@@ -65,12 +64,9 @@ export interface HeaderData {
 export interface StatItem {
   id: string;
   icon: string;
-  /** number the counter runs up to */
   value: number;
-  /** shown right after the number, e.g. "+" or "%" */
   suffix?: string;
   label: string;
-  /** "green" or "blue" icon background */
   tone: string;
 }
 
@@ -80,7 +76,6 @@ export interface HeroData {
   labelIcon: string;
   titleTop: string;
   titleAccent: string;
-  /** part of titleAccent drawn with the green brush stroke under it */
   titleUnderline: string;
   description: string;
   image: string;
@@ -92,7 +87,6 @@ export interface FeatureItem {
   id: string;
   icon: string;
   title: string;
-  /** "green" or "blue" icon background */
   tone: string;
 }
 
@@ -107,9 +101,8 @@ export interface AboutData {
 
 export interface ServiceItem {
   id: string;
-  /** "\n" starts a new line of the title */
   title: string;
-  description: string;
+  text: string;
   tags: { id: string; text: string }[];
   image: string;
   imageAlt: string;
@@ -198,7 +191,9 @@ export interface ContactData {
   description: string;
   image: string;
   imageAlt: string;
-  formTitle: string;
+  form: {
+    title: string;
+  };
 }
 
 export interface FormField {
@@ -214,6 +209,7 @@ export interface EnquiryFormData {
     service: FormField;
     message: FormField;
   };
+  serviceOptions: string[];
   button: string;
   sending: string;
   successTitle: string;

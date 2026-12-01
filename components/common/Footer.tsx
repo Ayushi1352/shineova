@@ -19,7 +19,7 @@ export const Footer = async ({ data }: { data?: FooterData }) => {
         <p className="text-center font-heading text-sm font-semibold sm:text-left sm:text-[1rem] lg:text-[1.45rem]">{copyright}</p>
         <div className="flex items-center">
           <span aria-hidden="true" className="mr-5 hidden h-9 w-[0.125rem] bg-[var(--color-white-90)] sm:block lg:mr-[2.25rem] lg:h-[2.6rem]" />
-          <ul aria-label={data.socialTitle} className="flex items-center gap-3 lg:gap-[1rem]">
+          <ul aria-label={data.socialLabel} className="flex items-center gap-3 lg:gap-[1rem]">
             {data.socialLinks.map((social) => (
               <li key={social.id}>
                 <a

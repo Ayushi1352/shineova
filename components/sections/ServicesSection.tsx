@@ -17,7 +17,7 @@ const ServiceText = ({ item, imageLeft }: { item: ServiceItem; imageLeft: boolea
 
     <div className="mt-5 min-w-0 flex-1 lg:mt-0">
       {/* the design's line breaks (\n in the JSON) are kept from 1024px up */}
-      <p className="font-heading text-[0.95rem] font-medium leading-[1.55] text-[var(--color-text)] sm:text-[1rem] lg:whitespace-pre-line lg:text-[1.2rem] lg:leading-[1.22]">{item.description}</p>
+      <p className="font-heading text-[0.95rem] font-medium leading-[1.55] text-[var(--color-text)] sm:text-[1rem] lg:whitespace-pre-line lg:text-[1.2rem] lg:leading-[1.22]">{item.text}</p>
       <ul className="mt-4 flex flex-wrap gap-2 lg:mt-[0.95rem] lg:gap-x-[0.7rem] lg:gap-y-[0.55rem]">
         {item.tags.map((tag) => (
           <li

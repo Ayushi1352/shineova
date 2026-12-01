@@ -50,7 +50,7 @@
       ]
     },
     "Footer": {
-      "socialTitle": "Follow Us",
+      "socialLabel": "Follow Us",
       "socialLinks": [
         {
           "id": "facebook",
@@ -237,7 +237,7 @@
                 {
                   "id": "commercial-cleaning",
                   "title": "Commercial\nCleaning",
-                  "description": "We provide daily, weekly, and monthly\ncommercial cleaning solutions tailored to\nyour facility’s size and schedule. From lobbies to\nrestrooms and office spaces.",
+                  "text": "We provide daily, weekly, and monthly\ncommercial cleaning solutions tailored to\nyour facility’s size and schedule. From lobbies to\nrestrooms and office spaces.",
                   "tags": [
                     {
                       "id": "office",
@@ -274,7 +274,7 @@
                 {
                   "id": "home-cleaning",
                   "title": "Home\nCleaning",
-                  "description": "Complete and reliable home cleaning services\nto keep your living space fresh, hygienic and\nhealthy for you and your family.",
+                  "text": "Complete and reliable home cleaning services\nto keep your living space fresh, hygienic and\nhealthy for you and your family.",
                   "tags": [
                     {
                       "id": "dusting",
@@ -303,7 +303,7 @@
                 {
                   "id": "window-cleaning",
                   "title": "Window\nCleaning",
-                  "description": "Streak-free and effective window cleaning\nfor homes, offices, and commercial buildings\nto keep your spaces bright and clear.",
+                  "text": "Streak-free and effective window cleaning\nfor homes, offices, and commercial buildings\nto keep your spaces bright and clear.",
                   "tags": [
                     {
                       "id": "interior-windows",
@@ -328,7 +328,7 @@
                 {
                   "id": "carpet-cleaning",
                   "title": "Carpet\nCleaning",
-                  "description": "Deep cleaning for a fresh, stain-free and\nlong-lasting carpet, removing dust, dirt\nand allergens effectively.",
+                  "text": "Deep cleaning for a fresh, stain-free and\nlong-lasting carpet, removing dust, dirt\nand allergens effectively.",
                   "tags": [
                     {
                       "id": "stain-removal",
@@ -353,7 +353,7 @@
                 {
                   "id": "sofa-upholstery-cleaning",
                   "title": "Sofa &\nUpholstery\nCleaning",
-                  "description": "Professional cleaning for sofas, chairs and\nupholstery to remove dust, stains and\nallergens, keeping them fresh and like new.",
+                  "text": "Professional cleaning for sofas, chairs and\nupholstery to remove dust, stains and\nallergens, keeping them fresh and like new.",
                   "tags": [
                     {
                       "id": "sofa-cleaning",
@@ -515,7 +515,9 @@
               "description": "Have a question or need a cleaning service? We’re here to help!",
               "image": "/images/contact-cleaning-supplies.webp",
               "imageAlt": "Green cleaning bucket with spray bottles, towel and brush",
-              "formTitle": "Send Us a Message"
+              "form": {
+                "title": "Send Us a Message"
+              }
             }
           }
         },
@@ -544,6 +546,13 @@
                   "icon": "FiMessageSquare"
                 }
               },
+              "serviceOptions": [
+                "Commercial Cleaning",
+                "Home Cleaning",
+                "Window Cleaning",
+                "Carpet Cleaning",
+                "Sofa & Upholstery Cleaning"
+              ],
               "button": "Send Message",
               "sending": "Sending…",
               "successTitle": "Thank you, {name}!",
